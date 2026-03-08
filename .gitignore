@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pt
+runs/
+data/drone_dataset/
+data/*.jpg
+data/*.mp4
+*.zip
+
+# Demo ciktisini tut
+!src/output/drone1_result.jpg
